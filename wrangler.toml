@@ -1,5 +1,5 @@
 name = "xyzw-web-helper"
-compatibility_date = "2026-12-07"   # 换成你原来 Pages 里的日期
+compatibility_date = "2026-12-07"
 main = "./worker.js"
 
 [assets]
@@ -7,4 +7,5 @@ directory = "./dist"
 binding = "ASSETS"
 not_found_handling = "single-page-application"
 run_worker_first = ["/api/*"]
+
 
