@@ -1,4 +1,4 @@
-name = "xyzw-web-helper"
+name = "xyzw-web"
 compatibility_date = "2026-12-07"
 main = "./worker.js"
 
